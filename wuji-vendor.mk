@@ -350,6 +350,8 @@ PRODUCT_PACKAGES += \
     lib-rtpcore \
     lib-rtpsl \
     libCsecClient \
+    libGPMTEEC_vendor \
+    libGPTEE_vendor \
     libLenovoNvram \
     libQnnGpu \
     libQnnHtp \
@@ -434,6 +436,7 @@ PRODUCT_PACKAGES += \
     libsn100u_fw \
     libsn300u_fw \
     libspuprovisionids \
+    libssd \
     libssdStaticHelper \
     libstream_compress \
     libstream_pcm \
