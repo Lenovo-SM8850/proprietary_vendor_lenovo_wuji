@@ -596,12 +596,6 @@ PRODUCT_PACKAGES += \
     libqll \
     libqllengine \
     libqmiextservices \
-    libqms \
-    libqms_client \
-    libqms_coex_sdk \
-    libqms_optimized_route_mgr_sdk \
-    libqms_packetstats_sdk \
-    libqms_sdf_sdk \
     libqpt \
     libqsegnet \
     libqsegnetunittest \
@@ -767,7 +761,6 @@ PRODUCT_PACKAGES += \
     nvram_cc \
     port-bridge \
     qcc-vendor \
-    qms \
     qseecomd \
     qtigetprop \
     qtisetprop \
