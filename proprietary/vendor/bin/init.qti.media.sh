@@ -90,7 +90,7 @@ case "$target" in
         #BEGIN LENOVO WUJI-2568, zhongzy5, enable qcom parser
         setprop vendor.mm.target.enable.qcom_parser 16563967
         #END WUJI-2568
-        if [ $build_codename -le "16" ]; then
+        if [ $build_codename -le "17" ]; then
             setprop vendor.netflix.bsp_rev "Q8850-41474-1"
         fi
         case "$soc_hwid" in
