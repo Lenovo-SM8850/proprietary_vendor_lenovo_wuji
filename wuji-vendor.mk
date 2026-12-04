@@ -747,7 +747,6 @@ PRODUCT_PACKAGES += \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
-    init.qcrild \
     install_attest_key \
     ks \
     loadalgo \
@@ -766,12 +765,9 @@ PRODUCT_PACKAGES += \
     spdaemon \
     spu_install_keybox \
     sscrpcd \
-    start_subsys \
-    system_dlkm_modprobe \
     thermal-engine-v2 \
     vendor.dpmd \
     vendor_cmd_tool \
-    vendor_modprobe \
     wfdhdcphalservice \
     wifi_qos_daemon \
     xtwifi-client

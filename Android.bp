@@ -13926,14 +13926,6 @@ cc_prebuilt_binary {
 }
 
 sh_binary {
-    name: "init.qcrild",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcrild.sh",
-    filename: "init.qcrild.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "install_attest_key",
     owner: "lenovo",
     src: "proprietary/vendor/bin/install_attest_key",
@@ -14439,22 +14431,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "start_subsys",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/start_subsys.sh",
-    filename: "start_subsys.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "system_dlkm_modprobe",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/system_dlkm_modprobe.sh",
-    filename: "system_dlkm_modprobe.sh",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "thermal-engine-v2",
     owner: "lenovo",
@@ -14542,14 +14518,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "vendor_modprobe",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/vendor_modprobe.sh",
-    filename: "vendor_modprobe.sh",
     soc_specific: true,
 }
 
