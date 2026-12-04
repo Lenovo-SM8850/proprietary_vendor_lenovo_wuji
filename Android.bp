@@ -13942,30 +13942,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qti.kernel.debug-canoe",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.kernel.debug-canoe.sh",
-    filename: "init.qti.kernel.debug-canoe.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.debug",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.kernel.debug.sh",
-    filename: "init.qti.kernel.debug.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.early_debug",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.kernel.early_debug.sh",
-    filename: "init.qti.kernel.early_debug.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qti.media",
     owner: "lenovo",
     src: "proprietary/vendor/bin/init.qti.media.sh",
