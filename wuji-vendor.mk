@@ -739,7 +739,6 @@ PRODUCT_PACKAGES += \
     android.hardware.powerstats-service.qti \
     android.hardware.security.onekeymint-service-qti \
     qcrilNrd \
-    vendor.lenovo.hardware.vibrator_dual-service \
     vendor.qti.MemHal-service \
     vendor.qti.hardware.vibrator.service-lenovo \
     ims-dataservice-daemon \
