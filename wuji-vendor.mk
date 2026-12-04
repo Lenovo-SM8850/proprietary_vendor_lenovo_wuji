@@ -749,9 +749,6 @@ PRODUCT_PACKAGES += \
     imsdaemon \
     init.qcom.post_boot \
     init.qcrild \
-    init.qti.kernel.debug-canoe \
-    init.qti.kernel.debug \
-    init.qti.kernel.early_debug \
     init.qti.media \
     init.qti.qcv \
     install_attest_key \
