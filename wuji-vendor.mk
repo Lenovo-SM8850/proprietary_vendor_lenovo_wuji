@@ -747,10 +747,7 @@ PRODUCT_PACKAGES += \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
-    init.qcom.post_boot \
     init.qcrild \
-    init.qti.media \
-    init.qti.qcv \
     install_attest_key \
     ks \
     loadalgo \
