@@ -13686,39 +13686,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.lenovo.hardware.vibrator_dual-service",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.lenovo.hardware.vibrator_dual-service",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libsoc_helper",
-                "liblog",
-                "libutils",
-                "libhardware",
-                "libbase",
-                "libbinder_ndk",
-                "vendor.lenovo.hardware.vibrator_dual-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "vendor.qti.MemHal-service",
     owner: "lenovo",
     target: {
@@ -13740,40 +13707,6 @@ cc_prebuilt_binary {
                 "libmemgen",
                 "libqti-perfd-client",
                 "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.qti.hardware.vibrator.service-lenovo",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "libbase",
-                "libbinder_ndk",
-                "android.hardware.vibrator-V2-ndk",
-                "vendor.aac.hardware.richtap.vibrator-V1-ndk",
-                "vendor.qti.hardware.vibrator.impl-lenovo",
-                "libaacvibrator",
-                "liblog",
-                "libc++",
-                "libc",
                 "libm",
                 "libdl",
             ],
