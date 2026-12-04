@@ -13926,34 +13926,10 @@ cc_prebuilt_binary {
 }
 
 sh_binary {
-    name: "init.qcom.post_boot",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcom.post_boot.sh",
-    filename: "init.qcom.post_boot.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qcrild",
     owner: "lenovo",
     src: "proprietary/vendor/bin/init.qcrild.sh",
     filename: "init.qcrild.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.media",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.media.sh",
-    filename: "init.qti.media.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.qcv",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.qcv.sh",
-    filename: "init.qti.qcv.sh",
     soc_specific: true,
 }
 
