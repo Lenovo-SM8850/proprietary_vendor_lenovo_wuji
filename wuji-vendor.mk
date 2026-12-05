@@ -586,7 +586,6 @@ PRODUCT_PACKAGES += \
     shsusrd \
     spdaemon \
     spu_install_keybox \
-    sscrpcd \
     thermal-engine-v2 \
     vendor.dpmd \
     wfdhdcphalservice \
