@@ -16,64 +16,25 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/etc/DOFG_XCPD.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/DOFG_XCPD.pmd \
     vendor/lenovo/wuji/proprietary/vendor/etc/DOFG_YHTJ.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/DOFG_YHTJ.pmd \
     vendor/lenovo/wuji/proprietary/vendor/etc/DOFG_YJWJ.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/DOFG_YJWJ.pmd \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_cdp/CDP_alor_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_cdp/CDP_alor_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_cdp/CDP_alor_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_cdp/CDP_alor_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_mtp_wcd9378/MTP_alor_wcd9378_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_mtp_wcd9378/MTP_alor_wcd9378_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_mtp_wcd9378/MTP_alor_wcd9378_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_mtp_wcd9378/MTP_alor_wcd9378_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_mtp_wcd939x/MTP_alor_wcd939x_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_mtp_wcd939x/MTP_alor_wcd939x_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_mtp_wcd939x/MTP_alor_wcd939x_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_mtp_wcd939x/MTP_alor_wcd939x_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_qrd/QRD_alor_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_qrd/QRD_alor_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/alor_qrd/QRD_alor_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_qrd/QRD_alor_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_atp/ATP_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_atp/ATP_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_atp/ATP_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_atp/ATP_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_cdp/CDP_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_cdp/CDP_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_cdp/CDP_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_cdp/CDP_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_cdp_wsa884x/CDP_wsa884x_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_cdp_wsa884x/CDP_wsa884x_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_cdp_wsa884x/CDP_wsa884x_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_cdp_wsa884x/CDP_wsa884x_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_cdp_wsa885xi2s/CDP_wsa885xi2s_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_cdp_wsa885xi2s/CDP_wsa885xi2s_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_cdp_wsa885xi2s/CDP_wsa885xi2s_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_cdp_wsa885xi2s/CDP_wsa885xi2s_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_mtp/MTP_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_mtp/MTP_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_mtp/MTP_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_mtp/MTP_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_mtp_qmp/MTP_canoe_qmp_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_mtp_qmp/MTP_canoe_qmp_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_mtp_qmp/MTP_canoe_qmp_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_mtp_qmp/MTP_canoe_qmp_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_mtp_wsa884x/MTP_canoe_wsa884x_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_mtp_wsa884x/MTP_canoe_wsa884x_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_mtp_wsa884x/MTP_canoe_wsa884x_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_mtp_wsa884x/MTP_canoe_wsa884x_workspaceFileXml.qwsp \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_qrd/QRD_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_qrd/QRD_acdb_cal.acdb \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_qrd/QRD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_qrd/QRD_workspaceFileXml.qwsp \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_qrd_wsa884x/QRD_canoe_wsa884x_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_qrd_wsa884x/QRD_canoe_wsa884x_acdb_cal.acdb \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/canoe_qrd_wsa884x/QRD_canoe_wsa884x_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/canoe_qrd_wsa884x/QRD_canoe_wsa884x_workspaceFileXml.qwsp \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/ffv_models/ffv__16.0.1.1_0.0__eai_5.7_enpu_v6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__16.0.1.1_0.0__eai_5.7_enpu_v6.pmd \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.40.1.10_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_0.0__19.0.1_0.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.40.1.10_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_0.0__19.0.1_0.0__eai_5.6.0_enpuv6.pmd \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.40.1.11_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.40.1.11_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_1.0__19.0.1_1.0__eai_5.11.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_1.0__19.0.1_1.0__eai_5.11.0_enpuv6.pmd \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.60.1.3_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.60.1.3_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_0.0__eai_5.11.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.14_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_0.0__eai_5.11.0_enpuv6.pmd \
-    vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.7.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.7.0_enpuv6.pmd \
     vendor/lenovo/wuji/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd \
-    vendor/lenovo/wuji/proprietary/vendor/etc/assets/usrimg:$(TARGET_COPY_OUT_VENDOR)/etc/assets/usrimg \
     vendor/lenovo/wuji/proprietary/vendor/etc/attest/TB324ZC000000000_strongbox.xml.enc:$(TARGET_COPY_OUT_VENDOR)/etc/attest/TB324ZC000000000_strongbox.xml.enc \
     vendor/lenovo/wuji/proprietary/vendor/etc/attest/TB324ZC000000006.xml.enc:$(TARGET_COPY_OUT_VENDOR)/etc/attest/TB324ZC000000006.xml.enc \
-    vendor/lenovo/wuji/proprietary/vendor/etc/audio/sku_whale/audio_effects_config_stub.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_whale/audio_effects_config_stub.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/backend_conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/backend_conf.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/data/dsi_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/dsi_config.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/display/DPU1030.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1030.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/display/DPU6100.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU6100.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/display/DPU870.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU870.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/display/DPU920.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU920.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dsc_cmd_C3D_cali_p3.txt:$(TARGET_COPY_OUT_VENDOR)/etc/display/panel_dsi_wuji_rm693a0_tianma_dsc_cmd_C3D_cali_p3.txt \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dsc_cmd_C3D_cali_pcc.txt:$(TARGET_COPY_OUT_VENDOR)/etc/display/panel_dsi_wuji_rm693a0_tianma_dsc_cmd_C3D_cali_pcc.txt \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dsc_cmd_C3D_cali_srgb.txt:$(TARGET_COPY_OUT_VENDOR)/etc/display/panel_dsi_wuji_rm693a0_tianma_dsc_cmd_C3D_cali_srgb.txt \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_p3.txt:$(TARGET_COPY_OUT_VENDOR)/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_p3.txt \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_pcc.txt:$(TARGET_COPY_OUT_VENDOR)/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_pcc.txt \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_srgb.txt:$(TARGET_COPY_OUT_VENDOR)/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_srgb.txt \
-    vendor/lenovo/wuji/proprietary/vendor/etc/display/qdcm_calib_data_ft8726_lcd_video_mode_dsi_focaltech_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_ft8726_lcd_video_mode_dsi_focaltech_panel_with_DSC.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/qdcm_calib_data_rm693a0_amoled_cmd_mode_dsi_tianma_panel_with_DSC_10bit.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_rm693a0_amoled_cmd_mode_dsi_tianma_panel_with_DSC_10bit.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/display/qdcm_calib_data_rm693a0_amoled_cmd_mode_dsi_tianma_panel_with_DSC_10bit_dvt2.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_rm693a0_amoled_cmd_mode_dsi_tianma_panel_with_DSC_10bit_dvt2.json \
-    vendor/lenovo/wuji/proprietary/vendor/etc/displayconfig/display_id_4630946850534658451.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946850534658451.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/displayconfig/display_id_4630947039571902850.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947039571902850.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/displayconfig/display_id_4630947039571902851.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947039571902851.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/displayconfig/display_id_4630947075271898515.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947075271898515.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
     vendor/lenovo/wuji/proprietary/vendor/etc/hexlp/hexlpservice_boot_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexlp/hexlpservice_boot_config.json \
@@ -91,7 +52,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/etc/init/vendor.qsap.mpamsvc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.mpamsvc.rc \
     vendor/lenovo/wuji/proprietary/vendor/etc/init/vendor.qti.hardware.vibrator.service-lenovo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.vibrator.service-lenovo.rc \
     vendor/lenovo/wuji/proprietary/vendor/etc/init/vendor.qti.qspmhal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspmhal-service.rc \
-    vendor/lenovo/wuji/proprietary/vendor/etc/init/yepdiag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/yepdiag.rc \
     vendor/lenovo/wuji/proprietary/vendor/etc/media_canoe_v3/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_v3/video_system_specs.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/media_codecs_canoe_v2_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_canoe_v2_vendor.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/media_codecs_canoe_v3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_canoe_v3.xml \
@@ -109,12 +69,10 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/etc/media_profiles_canoe_v3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_canoe_v3.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/media_profiles_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_vendor.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/mmi/layout/main.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mmi/layout/main.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/modem_configs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/modem_configs.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/perf/factorsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/factorsconfig.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/perf/perfboostsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfboostsconfig.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/perf/qapeboostsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/qapeboostsconfig.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/perf/targetconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetconfig.xml \
-    vendor/lenovo/wuji/proprietary/vendor/etc/perf/testcommonresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/testcommonresourceconfigs.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/permissions/android.software.vulkan.deqp.level.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.vulkan.deqp.level.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/noRil/apq_excluded_telephony_features.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/pwr/GamePowerOptFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/GamePowerOptFeature.xml \
@@ -148,11 +106,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql:$(TARGET_COPY_OUT_VENDOR)/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql \
     vendor/lenovo/wuji/proprietary/vendor/etc/qcril_database/upgrade/other/0016_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/etc/qcril_database/upgrade/other/0016_version_update_ecc_table.sql \
     vendor/lenovo/wuji/proprietary/vendor/etc/qcvm_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/qcvm_config.json \
-    vendor/lenovo/wuji/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/battery_fail.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/battery_fail.png \
-    vendor/lenovo/wuji/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/battery_scale.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/battery_scale.png \
-    vendor/lenovo/wuji/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/battery_fail.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/battery_fail.png \
-    vendor/lenovo/wuji/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/battery_scale.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/battery_scale.png \
-    vendor/lenovo/wuji/proprietary/vendor/etc/seccomp_policy/atfwd@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/atfwd@2.0.policy \
     vendor/lenovo/wuji/proprietary/vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.base-arm64.policy \
     vendor/lenovo/wuji/proprietary/vendor/etc/seccomp_policy/hexlp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/hexlp.policy \
     vendor/lenovo/wuji/proprietary/vendor/etc/seccomp_policy/qcrilnr@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qcrilnr@2.0.policy \
@@ -175,7 +128,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_tmd3765_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_tmd3765_0.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/molokai_mtp_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_mtp_mmc56x3x_0.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
-    vendor/lenovo/wuji/proprietary/vendor/etc/telephony_packages.xml:$(TARGET_COPY_OUT_VENDOR)/etc/telephony_packages.xml \
     vendor/lenovo/wuji/proprietary/vendor/etc/thermal-engine_battery_0.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine_battery_0.conf \
     vendor/lenovo/wuji/proprietary/vendor/etc/thermal-engine_battery_1.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine_battery_1.conf \
     vendor/lenovo/wuji/proprietary/vendor/etc/thermal-engine_battery_2.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine_battery_2.conf \
@@ -226,34 +178,10 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/firmware/9_flicker_green.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/9_flicker_green.bin \
     vendor/lenovo/wuji/proprietary/vendor/firmware/9_flicker_orange.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/9_flicker_orange.bin \
     vendor/lenovo/wuji/proprietary/vendor/firmware/9_flicker_red.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/9_flicker_red.bin \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b00 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b01 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b02 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b04 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b08 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b09 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b17 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b18 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b20 \
     vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.elf \
     vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mdt \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b00 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b01 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b02 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b03 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b04 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b08 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b09 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b17 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b18 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b20 \
     vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.elf \
     vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/CAMERA_ICP_1.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.mdt \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/HYNIX_A003_3Dv9_UFS_4_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/HYNIX_A003_3Dv9_UFS_4_1.bin \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/SAVONA_V8_TLC_1Tb_UFS41_GENERAL_P20_FW00.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/SAVONA_V8_TLC_1Tb_UFS41_GENERAL_P20_FW00.bin \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/SAVONA_V8_TLC_512Gb_UFS41_GENERAL_P20_FW00.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/SAVONA_V8_TLC_512Gb_UFS41_GENERAL_P20_FW00.bin \
     vendor/lenovo/wuji/proprietary/vendor/firmware/arcface_ta.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b00 \
     vendor/lenovo/wuji/proprietary/vendor/firmware/arcface_ta.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b01 \
     vendor/lenovo/wuji/proprietary/vendor/firmware/arcface_ta.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b03 \
@@ -264,53 +192,23 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/firmware/arcface_ta.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b08 \
     vendor/lenovo/wuji/proprietary/vendor/firmware/arcface_ta.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.mdt \
     vendor/lenovo/wuji/proprietary/vendor/firmware/aw882xx_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_acf.bin \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b00 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b01 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b02 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b03 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b08 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b09 \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b19 \
     vendor/lenovo/wuji/proprietary/vendor/firmware/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mdt \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/ffu_config.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/ffu_config.txt \
     vendor/lenovo/wuji/proprietary/vendor/firmware/gen80000_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_zap.mbn \
     vendor/lenovo/wuji/proprietary/vendor/firmware/gen80200_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_zap.mbn \
     vendor/lenovo/wuji/proprietary/vendor/firmware/goodix_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_config.bin \
     vendor/lenovo/wuji/proprietary/vendor/firmware/goodix_config.cfgb:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_config.cfgb \
     vendor/lenovo/wuji/proprietary/vendor/firmware/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_firmware.bin \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/goodix_test_limits.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_test_limits.csv \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/venus_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_unsigned.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/venus_v6.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_v6.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/venus_v6_rsa.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_v6_rsa.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/venus_v7.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_v7.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/vpu20_1v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/vpu20_1v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v_unsigned.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/vpu30_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu30_4v.mbn \
     vendor/lenovo/wuji/proprietary/vendor/firmware/vpu40_1v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_1v.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/vpu40_1v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_1v_unsigned.mbn \
     vendor/lenovo/wuji/proprietary/vendor/firmware/vpu40_2v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/vpu40_2v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v_unsigned.mbn \
     vendor/lenovo/wuji/proprietary/vendor/firmware/vpu40_2v_v1.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v_v1.mbn \
-    vendor/lenovo/wuji/proprietary/vendor/firmware/vpu40_2v_v1_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v_v1_unsigned.mbn \
     vendor/lenovo/wuji/proprietary/vendor/gpu/kbc/sequence_manifest.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/sequence_manifest.bin \
-    vendor/lenovo/wuji/proprietary/vendor/gpu/kbc/unified_kbcs_32.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_32.bin \
     vendor/lenovo/wuji/proprietary/vendor/gpu/kbc/unified_kbcs_64.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_64.bin \
     vendor/lenovo/wuji/proprietary/vendor/gpu/kbc/unified_ksqs.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_ksqs.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib/cpufd_v1_2_0_32.bin:$(TARGET_COPY_OUT_VENDOR)/lib/cpufd_v1_2_0_32.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.sensormodule.s5kjns_qtech_main.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.s5kjns_qtech_main.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.sensormodule.sc820acs_ofilm_front.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.sc820acs_ofilm_front.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.sensorsocmap.socid_map.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensorsocmap.socid_map.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.default.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.default.canoe.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_default.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.s5kjns_qtech_main.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.s5kjns_qtech_main.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.sc820acs_ofilm_front.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sc820acs_ofilm_front.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/fdconfigcpufd.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigcpufd.bin \
@@ -321,36 +219,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libdolbyproxyandroid-system \
     btaudio_offload_if \
-    com.qti.eeprom.gt24p128c2csli_imx766 \
-    com.qti.eeprom.irs2381c_polar \
-    com.qti.eeprom.p24c256c_imx766 \
-    com.qti.eeprom.truly_cmb433 \
-    com.qti.ois.bu63169gwz \
-    com.qti.ois.dw9784 \
-    com.qti.sensor.imx362 \
-    com.qti.sensor.imx363 \
-    com.qti.sensor.imx376 \
-    com.qti.sensor.imx386 \
-    com.qti.sensor.imx476 \
-    com.qti.sensor.imx519 \
-    com.qti.sensor.imx858 \
-    com.qti.sensor.max7366_6dof \
-    com.qti.sensor.max7366_eyetrack \
-    com.qti.sensor.max7366_ov6211 \
-    com.qti.sensor.max7366_ov9282 \
-    com.qti.sensor.ov13855 \
-    com.qti.sensor.ov32c4c \
-    com.qti.sensor.ov7251 \
-    com.qti.sensor.s5k2l7 \
-    com.qti.sensor.s5k33dxx \
-    com.qti.sensor.s5k3m5 \
-    com.qti.sensor.s5k3p9 \
-    com.qti.sensor.s5k4h7 \
-    com.qti.sensor.s5k5e9yu05 \
-    com.qti.sensor.s5k5e9yx04 \
-    com.qti.sensor.s5khp1s \
-    com.qti.sensor.s5kjd1sp \
-    com.qti.sensor.s5kjn5 \
     com.qti.sensor.s5kjns_qtech_main \
     com.qti.sensor.sc820acs_ofilm_front \
     com.qti.eisv2 \
@@ -502,12 +370,8 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     libATFWD \
     libCsecClient \
-    libGPMTEEC_vendor \
-    libGPTEE_vendor \
-    libLenovoNvram \
     libQnnGpu \
     libQnnHtp \
-    libQnnHtpNetRunExtensions \
     libQnnHtpPrepare \
     libQnnHtpV81Stub \
     libQnnNetRunDirectV81Skel \
@@ -538,7 +402,6 @@ PRODUCT_PACKAGES += \
     libcamxofeswl \
     libcamxqsatalgo \
     libcamxsettingsmanager \
-    libcamxsocketclientutil \
     libcamxsocketserverutil \
     libcamxswispiqmodule \
     libcamxswlipedriver \
@@ -567,7 +430,6 @@ PRODUCT_PACKAGES += \
     libipebpsstriping170 \
     libipebpsstriping480 \
     libisphwsetting \
-    libkeymasterprovision \
     libloc_ril_client \
     liblqe \
     libmfGhostDetection \
@@ -594,25 +456,18 @@ PRODUCT_PACKAGES += \
     libqfdservice \
     libqll \
     libqllengine \
-    libqmiextservices \
     libqpt \
     libqsegnet \
-    libqsegnetunittest \
     libqsh \
-    libqtnodes \
     libqwes \
     libril-db \
     libril-legacy \
-    libril-qc-ltedirectdisc \
-    libril-qc-radioconfig \
     librilqmimiscservices \
     libsdmextension \
     libsession_compress_config \
     libsession_voice_config \
     libsiminputgenutil \
-    libsn100u_fw \
     libssd \
-    libssdStaticHelper \
     libstream_compress \
     libstream_pcm \
     libsystem_health_mon2 \
@@ -621,7 +476,6 @@ PRODUCT_PACKAGES += \
     libvmfilexfer \
     libwms \
     libwqe \
-    libpseudocryptoplugin \
     qcrilInterfaces \
     qcrilIntermodulemsgs \
     qcrilMarshal \
@@ -641,7 +495,6 @@ PRODUCT_PACKAGES += \
     qcrilNr_aidl_UimRemoteServer \
     qcrilNr_aidl_UimService \
     qcrilNr_aidl_common \
-    qcril_client \
     qcrild_libqcrilnr \
     qcrild_libqcrilnrutils \
     qtiPeripheralMgr \
@@ -690,7 +543,6 @@ PRODUCT_PACKAGES += \
     imssettings \
     qcrilmsgtunnel \
     qcrilhook \
-    odpmanagerlib.jar \
     android.hardware.radio.config.xml \
     android.hardware.radio.data.xml \
     android.hardware.radio.messaging.xml \
@@ -715,21 +567,15 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim.xml \
     vendor.qti.hardware.radio.uim_remote_client.xml \
     vendor.qti.hardware.radio.uim_remote_server.xml \
-    manifest_whale.xml \
     KmInstallKeybox \
-    activespu \
     adpl \
     avf_qcvm_manager \
-    aw882xx_cali \
-    camera-preamble.json \
-    ccid_daemon_nr \
     check_attest_keybox \
     cnd \
     cnss-daemon \
     colorbin \
     decrypt_keybox \
     diag-router \
-    fm_qsoc_patches \
     hexlpservice \
     hlosminkdaemon \
     android.hardware.biometrics.face@4.0-service.face \
@@ -745,8 +591,6 @@ PRODUCT_PACKAGES += \
     ims_rtp_daemon \
     imsdaemon \
     install_attest_key \
-    ks \
-    loadalgo \
     lowi-server \
     nvram_cc \
     port-bridge \
@@ -758,13 +602,11 @@ PRODUCT_PACKAGES += \
     qwesd \
     sec_nvm \
     shsusrd \
-    smartpa_tool \
     spdaemon \
     spu_install_keybox \
     sscrpcd \
     thermal-engine-v2 \
     vendor.dpmd \
-    vendor_cmd_tool \
     wfdhdcphalservice \
     wifi_qos_daemon \
     xtwifi-client
