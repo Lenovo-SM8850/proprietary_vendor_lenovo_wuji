@@ -539,7 +539,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libQnnHtpV81Skel_so \
     vendor_lib_rfsa_adsp_libarc_htp_driver_skel_so \
     TimeService \
-    CarrierConfigResCommon_Sys \
     QtiTelephony \
     dpmserviceapp \
     ims \
