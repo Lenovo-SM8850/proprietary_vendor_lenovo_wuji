@@ -171,7 +171,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/etc/wifi/CNN_Orne_xPA_6G_20MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_Orne_xPA_6G_20MHz_MM.tflite \
     vendor/lenovo/wuji/proprietary/vendor/etc/wifi/CNN_Orne_xPA_6G_320MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_Orne_xPA_6G_320MHz_EVM.tflite \
     vendor/lenovo/wuji/proprietary/vendor/etc/wifi/CNN_Orne_xPA_6G_320MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_Orne_xPA_6G_320MHz_MM.tflite \
-    vendor/lenovo/wuji/proprietary/vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini \
     vendor/lenovo/wuji/proprietary/vendor/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini \
     vendor/lenovo/wuji/proprietary/vendor/etc/wifi/vendor_cmd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/vendor_cmd.xml \
     vendor/lenovo/wuji/proprietary/vendor/firmware/10_100_green.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/10_100_green.bin \
