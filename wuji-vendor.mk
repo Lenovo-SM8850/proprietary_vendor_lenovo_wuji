@@ -408,7 +408,6 @@ PRODUCT_PACKAGES += \
     libclstc_tm \
     libcne \
     libcom.qti.chinodeutils \
-    libdev_speaker \
     libdisp-aba \
     libdisplayqos \
     libdpps \
@@ -458,7 +457,6 @@ PRODUCT_PACKAGES += \
     libsiminputgenutil \
     libssd \
     libstream_compress \
-    libstream_pcm \
     libsystem_health_mon2 \
     libvendor.goodix.hardware.biometrics.fingerprint.cap \
     libvideooptfeature \
