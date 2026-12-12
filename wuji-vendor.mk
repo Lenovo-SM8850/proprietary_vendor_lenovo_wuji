@@ -527,7 +527,6 @@ PRODUCT_PACKAGES += \
     QtiTelephony \
     dpmserviceapp \
     ims \
-    imssettings \
     qcrilmsgtunnel \
     com.qti.dpmframework \
     dpmapi \

@@ -10816,19 +10816,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "imssettings",
-    owner: "lenovo",
-    apk: "proprietary/system_ext/priv-app/imssettings/imssettings.apk",
-    preprocessed: true,
-    presigned: true,
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    system_ext_specific: true,
-}
-
-android_app_import {
     name: "qcrilmsgtunnel",
     owner: "lenovo",
     apk: "proprietary/system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
