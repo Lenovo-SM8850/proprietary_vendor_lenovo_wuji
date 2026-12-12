@@ -587,7 +587,6 @@ PRODUCT_PACKAGES += \
     spdaemon \
     spu_install_keybox \
     thermal-engine-v2 \
-    vendor.dpmd \
     wfdhdcphalservice \
     wifi_qos_daemon \
     xtwifi-client
