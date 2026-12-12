@@ -562,7 +562,6 @@ PRODUCT_PACKAGES += \
     check_attest_keybox \
     cnd \
     cnss-daemon \
-    colorbin \
     decrypt_keybox \
     diag-router \
     hexlpservice \

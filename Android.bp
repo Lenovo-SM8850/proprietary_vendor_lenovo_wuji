@@ -11250,32 +11250,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "colorbin",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/colorbin",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "decrypt_keybox",
     owner: "lenovo",
     target: {
