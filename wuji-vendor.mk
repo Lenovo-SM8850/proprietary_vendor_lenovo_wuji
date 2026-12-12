@@ -456,7 +456,6 @@ PRODUCT_PACKAGES += \
     libspukeymintprovision \
     libssd \
     libstream_compress \
-    libsystem_health_mon2 \
     libvendor.goodix.hardware.biometrics.fingerprint.cap \
     libvideooptfeature \
     libvmfilexfer \
