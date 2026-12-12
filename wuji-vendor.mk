@@ -455,6 +455,7 @@ PRODUCT_PACKAGES += \
     libsession_compress_config \
     libsession_voice_config \
     libsiminputgenutil \
+    libspukeymintprovision \
     libssd \
     libstream_compress \
     libsystem_health_mon2 \
