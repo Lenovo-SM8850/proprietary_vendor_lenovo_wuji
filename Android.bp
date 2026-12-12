@@ -11614,38 +11614,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "imsdaemon",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/imsdaemon",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libhidlbase",
-                "libcutils",
-                "libutils",
-                "lib-imscommon",
-                "libbinder_ndk",
-                "vendor.qti.ims.factoryaidlservice-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
 sh_binary {
     name: "install_attest_key",
     owner: "lenovo",

@@ -572,7 +572,6 @@ PRODUCT_PACKAGES += \
     android.hardware.security.onekeymint-service-qti \
     qcrilNrd \
     ims_rtp_daemon \
-    imsdaemon \
     install_attest_key \
     lowi-server \
     port-bridge \
