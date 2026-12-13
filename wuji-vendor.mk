@@ -427,7 +427,6 @@ PRODUCT_PACKAGES += \
     libofestriping \
     liboffscreenpoweroptfeature \
     libpsmoptfeature \
-    libqape_oem_ext \
     libqc2vppfilter \
     libqcrilDataModule \
     libqcrilNr \
