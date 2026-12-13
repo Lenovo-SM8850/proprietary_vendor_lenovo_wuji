@@ -565,7 +565,6 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.face@4.0-service.face \
     android.hardware.bluetooth@aidl-service-qti \
     android.hardware.gatekeeper-rust-service-qti \
-    android.hardware.powerstats-service.qti \
     android.hardware.security.onekeymint-service-qti \
     qcrilNrd \
     ims_rtp_daemon \
