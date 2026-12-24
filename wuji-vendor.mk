@@ -553,5 +553,4 @@ PRODUCT_PACKAGES += \
     spu_install_keybox \
     thermal-engine-v2 \
     wfdhdcphalservice \
-    wifi_qos_daemon \
-    xtwifi-client
+    wifi_qos_daemon
