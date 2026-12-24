@@ -11726,40 +11726,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "shsusrd",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/shsusrd",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libconfigdb",
-                "libcrypto",
-                "libdsutils",
-                "liblog",
-                "libssl",
-                "libqmi_cci",
-                "libqmi_common_so",
-                "libOpenCL",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "spdaemon",
     owner: "lenovo",
     target: {

@@ -545,7 +545,6 @@ PRODUCT_PACKAGES += \
     qwes_cli \
     qwesd \
     sec_nvm \
-    shsusrd \
     spdaemon \
     spu_install_keybox \
     thermal-engine-v2 \
