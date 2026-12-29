@@ -98,6 +98,8 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_lsm6dsv_0.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_mmc56x3x_0.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_qmc630x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qmc630x_0.json \
+    vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_qrd_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_mmc56x3x_0.json \
+    vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_qrdv2_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrdv2_mmc56x3x_0.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_stk3a5x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_stk3a5x_0.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/sensors/config/kaanapali_sx932x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_sx932x_0.json \
     vendor/lenovo/wuji/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
