@@ -11821,38 +11821,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "wifi_qos_daemon",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/wifi_qos_daemon",
-            ],
-            shared_libs: [
-                "liblog",
-                "libnl",
-                "libutils",
-                "libcutils",
-                "libwpa_client",
-                "libtensorflowlite_c_qcom",
-                "libminksocket_vendor",
-                "libqcbor",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
 filegroup {
     name: "libgdix_afe_blob",
     srcs: [
