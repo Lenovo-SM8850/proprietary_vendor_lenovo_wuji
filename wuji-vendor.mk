@@ -178,7 +178,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/com.qti.tuned.sc820acs_ofilm_front.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sc820acs_ofilm_front.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/camera/fdconfigcpufd.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigcpufd.bin \
     vendor/lenovo/wuji/proprietary/vendor/lib64/cpufd_v1_2_0.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/cpufd_v1_2_0.bin \
-    vendor/lenovo/wuji/proprietary/vendor/lib64/libhmegpu.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/libhmegpu.bin \
     vendor/lenovo/wuji/proprietary/vendor/persist/display/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/persist/display/dolby_vision.cfg
 
 PRODUCT_PACKAGES += \
