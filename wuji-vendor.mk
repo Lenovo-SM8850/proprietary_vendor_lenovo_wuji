@@ -386,8 +386,6 @@ PRODUCT_PACKAGES += \
     libril-legacy \
     librilqmimiscservices \
     libsdmextension \
-    libsession_compress_config \
-    libsession_voice_config \
     libsiminputgenutil \
     libspukeymintprovision \
     libssd \
